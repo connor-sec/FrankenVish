@@ -6,6 +6,14 @@ Items 1–5 are the core audio path: a microphone into the Roland VT-4, a short 
 
 Product photos are the manufacturers' or retailers' product images, saved in `images/` and credited to the product page they came from. Those photos are not covered by the MIT license on this repo.
 
+## ⚠️ Authorized use only
+
+FrankenVish is for authorized security testing, training, and research. Use it only within a documented scope that the organization you are testing has approved in writing. Calling people under a false identity, changing your voice to deceive them, or recording a call without the consent the law requires may break the law, a contract, or your organization's policy. Rules on call recording differ from place to place, so check the ones that apply to everyone on the call.
+
+Provided "as is", without warranty of any kind. This is not legal advice. Not affiliated with or endorsed by any of the manufacturers or retailers listed here.
+
+## Parts
+
 ### 1. Roland VT-4 — Voice transformer
 
 <img src="images/01-roland-vt4.jpg" alt="Roland VT-4 Voice Transformer" width="240">
